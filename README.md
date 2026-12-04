@@ -1,6 +1,6 @@
-# Otonom Araç Sensör Verisi Analizi
+# Sensör Analiz – Hafta 3 Tekrar Uygulaması
 
-Python + NumPy + Pandas tekrar uygulaması.
+İlk 2 haftanın (Python giriş, NumPy, Pandas) tekrarı olarak yazılmış küçük bir uygulama. Araç sensör verisinden (hız, engel mesafesi) ortalama hızı, en yakın engeli ve tehlikeli anları bulur. Fonksiyon ve class kullanımı içerir.
 
 ## Ne yapar?
 - `data/sensor_data.csv` dosyasını **Pandas** ile okur (zaman, hız, engel mesafesi, sensör tipi).
